@@ -1,0 +1,29 @@
+name: SwiftUIiOSSwiftfulUIComponentsDemo
+options:
+  bundleIdPrefix: com.freewind
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+packages:
+  SwiftfulUI:
+    url: https://github.com/SwiftfulThinking/SwiftfulUI.git
+    branch: main
+targets:
+  SwiftUIiOSSwiftfulUIComponentsDemo:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - Sources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.freewind.SwiftUIiOSSwiftfulUIComponentsDemo
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: YES
+        TARGETED_DEVICE_FAMILY: "1,2"
+        CODE_SIGN_STYLE: Automatic
+    dependencies:
+      - package: SwiftfulUI
