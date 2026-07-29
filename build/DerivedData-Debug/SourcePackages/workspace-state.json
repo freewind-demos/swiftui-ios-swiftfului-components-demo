@@ -1,0 +1,44 @@
+{
+  "object" : {
+    "artifacts" : [
+
+    ],
+    "dependencies" : [
+      {
+        "basedOn" : null,
+        "packageRef" : {
+          "identity" : "swiftfulrecursiveui",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/SwiftfulThinking/SwiftfulRecursiveUI.git",
+          "name" : "SwiftfulRecursiveUI"
+        },
+        "state" : {
+          "checkoutState" : {
+            "revision" : "3d2d5ac6efe70874fb5ffb2f8e1d5ccd457f4366",
+            "version" : "1.0.2"
+          },
+          "name" : "sourceControlCheckout"
+        },
+        "subpath" : "SwiftfulRecursiveUI"
+      },
+      {
+        "basedOn" : null,
+        "packageRef" : {
+          "identity" : "swiftfului",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/SwiftfulThinking/SwiftfulUI.git",
+          "name" : "SwiftfulUI"
+        },
+        "state" : {
+          "checkoutState" : {
+            "branch" : "main",
+            "revision" : "2cb71cdb1115d2c3a2677e693ab6b0b0b1146bc8"
+          },
+          "name" : "sourceControlCheckout"
+        },
+        "subpath" : "SwiftfulUI"
+      }
+    ]
+  },
+  "version" : 6
+}
